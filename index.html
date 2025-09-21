@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Watch Movies & TV Shows Online</title>
+    <meta name="description" content="Watch your favorite movies and TV shows online with our Netflix clone platform. Unlimited entertainment for everyone.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="netflix-logo">
+                    <span class="logo-text">NETFLIX</span>
+                </div>
+                <nav class="nav-menu">
+                    <ul class="nav-links">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#tv-shows" class="nav-link">TV Shows</a></li>
+                        <li><a href="#movies" class="nav-link">Movies</a></li>
+                        <li><a href="#new-popular" class="nav-link">New & Popular</a></li>
+                        <li><a href="#my-list" class="nav-link">My List</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="nav-right">
+                <button class="search-btn">🔍</button>
+                <div class="profile-menu">
+                    <div class="profile-avatar">👤</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Stranger Things</h1>
+                <p class="hero-description">When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.</p>
+                <div class="hero-buttons">
+                    <button class="btn-play">▶️ Play</button>
+                    <button class="btn-info">ℹ️ More Info</button>
+                </div>
+            </div>
+            <div class="hero-background"></div>
+        </section>
+
+        <!-- Movie Rows -->
+        <section class="content-rows">
+            <!-- Trending Now -->
+            <div class="movie-row">
+                <h2 class="row-title">Trending Now</h2>
+                <div class="movie-slider">
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="movie-title">Action Movie 1</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="movie-title">Drama Series</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <div class="movie-title">Sci-Fi Thriller</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <div class="movie-title">Comedy Show</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <div class="movie-title">Romance Film</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <div class="movie-title">Family Movie</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Netflix Originals -->
+            <div class="movie-row">
+                <h2 class="row-title">Netflix Originals</h2>
+                <div class="movie-slider">
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="movie-title">Original Series 1</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="movie-title">Original Film</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <div class="movie-title">Documentary</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <div class="movie-title">Limited Series</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <div class="movie-title">Animated Show</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <div class="movie-title">Reality Show</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Top Picks for You -->
+            <div class="movie-row">
+                <h2 class="row-title">Top Picks for You</h2>
+                <div class="movie-slider">
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="movie-title">Recommended 1</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="movie-title">Recommended 2</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <div class="movie-title">Recommended 3</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <div class="movie-title">Recommended 4</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <div class="movie-title">Recommended 5</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <div class="movie-title">Recommended 6</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Movies -->
+            <div class="movie-row">
+                <h2 class="row-title">Action Movies</h2>
+                <div class="movie-slider">
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="movie-title">Action Hero</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="movie-title">Superhero Film</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <div class="movie-title">Fast & Furious</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <div class="movie-title">Spy Thriller</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <div class="movie-title">War Movie</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <div class="movie-title">Adventure Film</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comedy Movies -->
+            <div class="movie-row">
+                <h2 class="row-title">Comedy Movies</h2>
+                <div class="movie-slider">
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="movie-title">Comedy Central</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="movie-title">Funny Movie</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <div class="movie-title">Stand-up Special</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <div class="movie-title">Romantic Comedy</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <div class="movie-title">Family Comedy</div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-poster" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <div class="movie-title">Comedy Series</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#about">About Netflix</a></li>
+                        <li><a href="#jobs">Jobs</a></li>
+                        <li><a href="#press">Press</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#help">Help Center</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#legal">Legal Notices</a></li>
+                        <li><a href="#privacy">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Account</h3>
+                    <ul>
+                        <li><a href="#account">Manage Account</a></li>
+                        <li><a href="#profile">Add Profile</a></li>
+                        <li><a href="#gift">Gift Cards</a></li>
+                        <li><a href="#media">Media Center</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Netflix Clone. This is a demo project for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
